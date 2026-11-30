@@ -617,6 +617,44 @@
       "bike": "Renpho Smart S",
       "app": "Rouvy",
       "device": "Rouvy"
+    },
+    {
+      "date": "2026-11-30",
+      "time": "18:40",
+      "map_name": "Berlin - The foggy centre (Germany)",
+      "distance_km": 12.0,
+      "moving_time": "23:45",
+      "elevation_m": 40,
+      "relative_effort": 50,
+      "weighted_avg_power_w": 156,
+      "total_work_kj": 230,
+      "training_load": 37,
+      "intensity_pct": 98,
+      "speed_avg_kmh": 30.3,
+      "speed_max_kmh": 36.6,
+      "heart_rate_avg_bpm": 168,
+      "heart_rate_max_bpm": 182,
+      "cadence_avg": 69,
+      "cadence_max": 99,
+      "power_avg_w": 161,
+      "power_max_w": 283,
+      "calories": 219,
+      "ftp": 160,
+      "url": "https://www.strava.com/activities/21180141000",
+      "elapsed_time": "25:41",
+      "zones": {
+        "recovery_sec": 0,
+        "endurance_sec": 0,
+        "tempo_sec": 55,
+        "threshold_sec": 1074,
+        "vo2max_sec": 246,
+        "anaerobic_sec": 44,
+        "neuromuscular_sec": 8
+      },
+      "bike_id": "b18660663",
+      "bike": "Renpho Smart S",
+      "app": "Rouvy",
+      "device": "Rouvy"
     }
   ]
 }
