@@ -1,0 +1,44 @@
+{
+  "year": 2026,
+  "month": "dec",
+  "rides": [
+    {
+      "date": "2026-12-02",
+      "time": "18:08",
+      "map_name": "Death Road | Yungas (Bolivia)",
+      "distance_km": 22.18,
+      "moving_time": "27:08",
+      "elevation_m": 4,
+      "relative_effort": 48,
+      "weighted_avg_power_w": 141,
+      "total_work_kj": 236,
+      "training_load": 35,
+      "intensity_pct": 88,
+      "speed_avg_kmh": 49.1,
+      "speed_max_kmh": 75.7,
+      "heart_rate_avg_bpm": 164,
+      "heart_rate_max_bpm": 178,
+      "cadence_avg": 67,
+      "cadence_max": 79,
+      "power_avg_w": 145,
+      "power_max_w": 218,
+      "calories": 225,
+      "ftp": 160,
+      "url": "https://www.strava.com/activities/21205300360",
+      "elapsed_time": "28:56",
+      "zones": {
+        "recovery_sec": 15,
+        "endurance_sec": 10,
+        "tempo_sec": 782,
+        "threshold_sec": 732,
+        "vo2max_sec": 53,
+        "anaerobic_sec": 26,
+        "neuromuscular_sec": 0
+      },
+      "bike_id": "b18660663",
+      "bike": "Renpho Smart S",
+      "app": "Rouvy",
+      "device": "Rouvy"
+    }
+  ]
+}
