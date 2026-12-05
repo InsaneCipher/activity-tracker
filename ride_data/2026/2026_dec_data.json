@@ -115,36 +115,6 @@
       "bike": "Renpho Smart S",
       "app": "Rouvy",
       "device": "Rouvy"
-    },
-    {
-      "date": "2026-12-05",
-      "time": "13:59",
-      "map_name": "Afternoon Ride",
-      "distance_km": 0.0,
-      "moving_time": "4:24:19",
-      "elevation_m": 0,
-      "relative_effort": 258,
-      "weighted_avg_power_w": null,
-      "total_work_kj": null,
-      "training_load": null,
-      "intensity_pct": null,
-      "speed_avg_kmh": 0.0,
-      "speed_max_kmh": 0.0,
-      "heart_rate_avg_bpm": 148,
-      "heart_rate_max_bpm": 174,
-      "cadence_avg": null,
-      "cadence_max": null,
-      "power_avg_w": null,
-      "power_max_w": null,
-      "calories": 2122,
-      "ftp": 160,
-      "url": "https://www.strava.com/activities/21241119923",
-      "elapsed_time": "4:24:19",
-      "zones": null,
-      "bike_id": null,
-      "bike": null,
-      "app": "Indoor",
-      "device": "Garmin Venu 4"
     }
   ]
 }
