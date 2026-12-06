@@ -376,6 +376,131 @@
           "heart_rate_avg_bpm": 107
         }
       ]
+    },
+    {
+      "id": 21254603613,
+      "url": "https://www.strava.com/activities/21254603613",
+      "name": "Evening Walk",
+      "type": "Walk",
+      "date": "2026-12-06",
+      "time": "18:52",
+      "distance_km": 11.15,
+      "moving_time": "1:57:33",
+      "moving_time_sec": 7053,
+      "elapsed_time": "1:57:33",
+      "elapsed_time_sec": 7053,
+      "pace_min_per_km": "10:32",
+      "speed_avg_kmh": 5.7,
+      "speed_max_kmh": 8.5,
+      "elevation_gain_m": 39,
+      "elevation_high_m": 78.6,
+      "elevation_low_m": 55.2,
+      "heart_rate_avg_bpm": 105,
+      "heart_rate_max_bpm": 130,
+      "cadence_avg_spm": 110,
+      "steps_estimated": 12930,
+      "calories": 772,
+      "relative_effort": 18,
+      "device": "Garmin Venu 4",
+      "description": null,
+      "splits": [
+        {
+          "km": 1,
+          "distance_m": 1002,
+          "moving_time": "10:58",
+          "pace_min_per_km": "10:56",
+          "elevation_change_m": 9.8,
+          "heart_rate_avg_bpm": 108
+        },
+        {
+          "km": 2,
+          "distance_m": 1000,
+          "moving_time": "10:30",
+          "pace_min_per_km": "10:30",
+          "elevation_change_m": 2.2,
+          "heart_rate_avg_bpm": 110
+        },
+        {
+          "km": 3,
+          "distance_m": 1000,
+          "moving_time": "10:06",
+          "pace_min_per_km": "10:06",
+          "elevation_change_m": 0.4,
+          "heart_rate_avg_bpm": 109
+        },
+        {
+          "km": 4,
+          "distance_m": 1001,
+          "moving_time": "10:13",
+          "pace_min_per_km": "10:13",
+          "elevation_change_m": -0.4,
+          "heart_rate_avg_bpm": 109
+        },
+        {
+          "km": 5,
+          "distance_m": 1004,
+          "moving_time": "10:25",
+          "pace_min_per_km": "10:22",
+          "elevation_change_m": -4.4,
+          "heart_rate_avg_bpm": 104
+        },
+        {
+          "km": 6,
+          "distance_m": 994,
+          "moving_time": "10:11",
+          "pace_min_per_km": "10:15",
+          "elevation_change_m": 6.6,
+          "heart_rate_avg_bpm": 109
+        },
+        {
+          "km": 7,
+          "distance_m": 1002,
+          "moving_time": "10:25",
+          "pace_min_per_km": "10:24",
+          "elevation_change_m": 1.8,
+          "heart_rate_avg_bpm": 104
+        },
+        {
+          "km": 8,
+          "distance_m": 999,
+          "moving_time": "10:26",
+          "pace_min_per_km": "10:26",
+          "elevation_change_m": -0.2,
+          "heart_rate_avg_bpm": 103
+        },
+        {
+          "km": 9,
+          "distance_m": 999,
+          "moving_time": "10:43",
+          "pace_min_per_km": "10:44",
+          "elevation_change_m": 0.6,
+          "heart_rate_avg_bpm": 101
+        },
+        {
+          "km": 10,
+          "distance_m": 1000,
+          "moving_time": "10:52",
+          "pace_min_per_km": "10:52",
+          "elevation_change_m": -2.6,
+          "heart_rate_avg_bpm": 98
+        },
+        {
+          "km": 11,
+          "distance_m": 1001,
+          "moving_time": "11:00",
+          "pace_min_per_km": "10:59",
+          "elevation_change_m": -13.0,
+          "heart_rate_avg_bpm": 99
+        },
+        {
+          "km": 12,
+          "distance_m": 150,
+          "moving_time": "1:44",
+          "pace_min_per_km": "11:33",
+          "elevation_change_m": 3.2,
+          "heart_rate_avg_bpm": 104
+        }
+      ]
     }
   ]
 }
