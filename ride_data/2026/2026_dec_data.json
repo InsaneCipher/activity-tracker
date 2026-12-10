@@ -153,6 +153,44 @@
       "bike": "Renpho Smart S",
       "app": "Rouvy",
       "device": "Rouvy"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "18:25",
+      "map_name": "Rio de Janeiro | Aterro do Flamengo (Brazil)",
+      "distance_km": 10.06,
+      "moving_time": "21:10",
+      "elevation_m": 25,
+      "relative_effort": 35,
+      "weighted_avg_power_w": 134,
+      "total_work_kj": 172,
+      "training_load": 24,
+      "intensity_pct": 84,
+      "speed_avg_kmh": 28.5,
+      "speed_max_kmh": 39.4,
+      "heart_rate_avg_bpm": 161,
+      "heart_rate_max_bpm": 174,
+      "cadence_avg": 69,
+      "cadence_max": 85,
+      "power_avg_w": 136,
+      "power_max_w": 218,
+      "calories": 165,
+      "ftp": 160,
+      "url": "https://www.strava.com/activities/21300290798",
+      "elapsed_time": "21:10",
+      "zones": {
+        "recovery_sec": 10,
+        "endurance_sec": 95,
+        "tempo_sec": 984,
+        "threshold_sec": 160,
+        "vo2max_sec": 11,
+        "anaerobic_sec": 11,
+        "neuromuscular_sec": 0
+      },
+      "bike_id": "b18660663",
+      "bike": "Renpho Smart S",
+      "app": "Rouvy",
+      "device": "Rouvy"
     }
   ]
 }
