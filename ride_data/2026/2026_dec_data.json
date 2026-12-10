@@ -191,6 +191,44 @@
       "bike": "Renpho Smart S",
       "app": "Rouvy",
       "device": "Rouvy"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "18:51",
+      "map_name": "Kyiv | Ride for Ukraine (Ukraine)",
+      "distance_km": 10.0,
+      "moving_time": "21:38",
+      "elevation_m": 62,
+      "relative_effort": 48,
+      "weighted_avg_power_w": 159,
+      "total_work_kj": 205,
+      "training_load": 35,
+      "intensity_pct": 99,
+      "speed_avg_kmh": 27.7,
+      "speed_max_kmh": 49.8,
+      "heart_rate_avg_bpm": 169,
+      "heart_rate_max_bpm": 186,
+      "cadence_avg": 70,
+      "cadence_max": 94,
+      "power_avg_w": 159,
+      "power_max_w": 277,
+      "calories": 196,
+      "ftp": 160,
+      "url": "https://www.strava.com/activities/21300593501",
+      "elapsed_time": "21:38",
+      "zones": {
+        "recovery_sec": 6,
+        "endurance_sec": 13,
+        "tempo_sec": 253,
+        "threshold_sec": 678,
+        "vo2max_sec": 238,
+        "anaerobic_sec": 96,
+        "neuromuscular_sec": 9
+      },
+      "bike_id": "b18660663",
+      "bike": "Renpho Smart S",
+      "app": "Rouvy",
+      "device": "Rouvy"
     }
   ]
 }
