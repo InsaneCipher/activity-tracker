@@ -229,6 +229,44 @@
       "bike": "Renpho Smart S",
       "app": "Rouvy",
       "device": "Rouvy"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "14:27",
+      "map_name": "Challenge Samorin (Slovakia)",
+      "distance_km": 29.9,
+      "moving_time": "1:07:58",
+      "elevation_m": 97,
+      "relative_effort": 53,
+      "weighted_avg_power_w": 110,
+      "total_work_kj": 452,
+      "training_load": 53,
+      "intensity_pct": 69,
+      "speed_avg_kmh": 26.4,
+      "speed_max_kmh": 44.7,
+      "heart_rate_avg_bpm": 145,
+      "heart_rate_max_bpm": 159,
+      "cadence_avg": 64,
+      "cadence_max": 76,
+      "power_avg_w": 111,
+      "power_max_w": 151,
+      "calories": 432,
+      "ftp": 160,
+      "url": "https://www.strava.com/activities/21333355492",
+      "elapsed_time": "1:08:33",
+      "zones": {
+        "recovery_sec": 44,
+        "endurance_sec": 3703,
+        "tempo_sec": 329,
+        "threshold_sec": 4,
+        "vo2max_sec": 0,
+        "anaerobic_sec": 0,
+        "neuromuscular_sec": 0
+      },
+      "bike_id": "b18660663",
+      "bike": "Renpho Smart S",
+      "app": "Rouvy",
+      "device": "Rouvy"
     }
   ]
 }
