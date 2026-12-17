@@ -305,6 +305,44 @@
       "bike": "Renpho Smart S",
       "app": "Rouvy",
       "device": "Rouvy"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "18:35",
+      "map_name": "Polsa (Italy)",
+      "distance_km": 10.2,
+      "moving_time": "1:01:21",
+      "elevation_m": 555,
+      "relative_effort": 121,
+      "weighted_avg_power_w": 163,
+      "total_work_kj": 607,
+      "training_load": 106,
+      "intensity_pct": 102,
+      "speed_avg_kmh": 10.0,
+      "speed_max_kmh": 50.8,
+      "heart_rate_avg_bpm": 165,
+      "heart_rate_max_bpm": 183,
+      "cadence_avg": 72,
+      "cadence_max": 92,
+      "power_avg_w": 165,
+      "power_max_w": 254,
+      "calories": 580,
+      "ftp": 160,
+      "url": "https://www.strava.com/activities/21380939350",
+      "elapsed_time": "1:05:02",
+      "zones": {
+        "recovery_sec": 6,
+        "endurance_sec": 7,
+        "tempo_sec": 203,
+        "threshold_sec": 2375,
+        "vo2max_sec": 615,
+        "anaerobic_sec": 462,
+        "neuromuscular_sec": 3
+      },
+      "bike_id": "b18660663",
+      "bike": "Renpho Smart S",
+      "app": "Rouvy",
+      "device": "Rouvy"
     }
   ]
 }
