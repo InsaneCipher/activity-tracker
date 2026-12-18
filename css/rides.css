@@ -81,12 +81,38 @@ td.speed{color:#127A5C;}
 
 /* ---------------- Routes: world map ---------------- */
 .map-card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 14px 10px;margin-bottom:8px;}
-.world-map-box{position:relative;}
+.world-map-box{position:relative;overflow:hidden;border-radius:10px;}
+.world-map-box .world-base{transform-origin:0 0;will-change:transform;transition:opacity .25s;}
+.world-map-box.crisp{background:#DCEAF5;}             /* the sea, once the picture fades */
+.world-map-box.crisp .world-base{opacity:0;}
+/* Zooming to a continent (js/map-zoom.js) */
+.world-overlay .ridden,.zoom-land path,.zoom-land circle{vector-effect:non-scaling-stroke;}
+.zoom-land{opacity:0;transition:opacity .25s;pointer-events:none;}
+.zoom-land.shown{opacity:1;}
+.zoom-land path,.zoom-land circle{fill:#4FAF7A;stroke:#fff;stroke-width:0.6;}
+.map-zoom-bar{display:none;align-items:center;justify-content:space-between;gap:10px;margin:-2px 0 10px;}
+.map-card.zoomed .map-zoom-bar{display:flex;}
+.map-zoom-name{font-weight:800;font-size:1rem;color:var(--ink);}
+.map-back{
+  height:32px;padding:0 14px;cursor:pointer;
+  font:600 0.82rem var(--font);color:var(--ink);
+  background:var(--bg-deep);border:1px solid transparent;border-radius:999px;
+}
+.map-back:hover{border-color:var(--line-strong);}
+#route-body tr.zoomable{cursor:pointer;}
+#route-body tr.zoomable:hover td{background:var(--panel-hover);}
+#route-body tr.zoom-active td{background:#FFF6D6;}
+#route-body tr.zoom-active td.name{box-shadow:inset 4px 0 0 var(--jersey);}
 .world-map-box .world-base{display:block;width:100%;height:auto;}
 .world-map-box .world-overlay{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;}
 .world-overlay .ridden{fill:var(--jersey);stroke:#9A7400;stroke-width:0.6;pointer-events:auto;}
 .world-overlay circle.ridden{stroke-width:0.8;}
 .world-overlay .ridden:hover{fill:#F2B705;}
+/* Zoomed in: countries in view that are in another continent are greyed out */
+.zoom-land .off{fill:#A3ABB3;}
+.world-overlay .ridden{transition:fill .25s,stroke .25s;}
+.world-overlay .ridden.off{fill:#B4BBC2;stroke:#868F98;}
+.world-overlay .ridden.off:hover{fill:#9AA2AA;}
 .map-tip{
   position:absolute;z-index:5;pointer-events:none;
   display:flex;align-items:center;gap:0 6px;flex-wrap:wrap;max-width:240px;

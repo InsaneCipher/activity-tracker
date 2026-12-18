@@ -13,7 +13,7 @@
 
 const cfg = window.GOAL_CONFIG;
 // Count units, for "3 rides", "1 walk", "1 ride every 3 weeks".
-const COUNT_WORDS = { rides: ['ride', 'rides'], walks: ['walk', 'walks'], hikes: ['hike', 'hikes'] };
+const COUNT_WORDS = { rides: ['ride', 'rides'], walks: ['walk', 'walks'], hikes: ['hike', 'hikes'], countries: ['country', 'countries'] };
 
 // 2.5 -> "2h 30m", 3 -> "3h"
 function hoursText(v) {
@@ -213,11 +213,13 @@ function yearRides(rides, year) {
 
 // How far a year goal has got: its value, the date it was reached (if it has
 // been) and, for single-activity goals, the best one.
-function yearGoalProgress(g, inYear) {
+// `all` is every activity, for goals that look at your history (e.g. first
+// time riding in a country).
+function yearGoalProgress(g, inYear, all = inYear) {
   let value = 0, reached = null, best = null;
   inYear.forEach(r => {
     if (g.count) {
-      if (g.count(r)) { value++; if (!reached && value >= g.target) reached = r.date; }
+      if (g.count(r, all)) { value++; if (!reached && value >= g.target) reached = r.date; }
       return;
     }
     const v = g.get(r);
@@ -274,7 +276,7 @@ function renderYearGoals(rides) {
     <div class="yp-bar"><i style="width:${pace * 100}%"></i></div>`;
 
   box.innerHTML = plan.goals.map(g => {
-    const { value, reached, best } = yearGoalProgress(g, inYear);
+    const { value, reached, best } = yearGoalProgress(g, inYear, rides);
     const pct = Math.min(value / g.target, 1);
     const left = Math.max(g.target - value, 0);
 
@@ -303,7 +305,7 @@ function renderYearGoals(rides) {
           <span class="yg-pct">${Math.round((value / g.target) * 100)}%</span>
         </div>
 
-        <div class="yg-value">${yearGoalValue(g, value)}<span> of ${yearGoalValue(g, g.target)}${g.single && g.unit === 'km' ? ` in one ${cfg.noun.one}` : ''}</span></div>
+        <div class="yg-value">${yearGoalValue(g, value)}<span> of ${yearGoalValue(g, g.target)}${g.single && (g.unit === 'km' || g.unit === 'm') ? ` in one ${cfg.noun.one}` : ''}</span></div>
         <div class="yg-bar">
           <i style="width:${pct * 100}%;background:${g.color}"></i>
           ${showPace ? `<b class="yg-marker" style="left:${pace * 100}%" title="Where you'd be today on an even pace: ${yearGoalValue(g, g.target * pace)}"></b>` : ''}
@@ -378,7 +380,7 @@ function goalSummary(items, c = cfg) {
     weekHit: c.weeklyMetrics.filter(m => now.totals[m.key] >= c.weeklyTargets[m.key]).length,
     weekTotal: c.weeklyMetrics.length,
     year,
-    yearHit: yearGoals.filter(g => yearGoalProgress(g, inYear).reached).length,
+    yearHit: yearGoals.filter(g => yearGoalProgress(g, inYear, items).reached).length,
     yearTotal: yearGoals.length,
   };
 }

@@ -17,6 +17,30 @@ const GOAL_METRICS = [
 // One list per year. `start` is when the goals begin: a date, or 'first ride'
 // for the day of your first ride that year.
 
+// A ride's country. The Ride Log works this out in js/rides.js; the homepage
+// doesn't load that file, so the same rules are repeated here for it.
+function goalCountry(r) {
+  if (typeof countryOf === 'function') return countryOf(r);
+  const route = (r.map_name || '').replace(/\s*\([^()]*\)\s*$/, '').trim();
+  const bracket = ((r.map_name || '').match(/\(([^()]+)\)\s*$/) || [])[1] || '';
+  if (route === 'Tour Of Hegra') return 'Saudi Arabia';
+  if (route === 'Bahrain') return 'Bahrain';
+  return { Hudayriyat: 'United Arab Emirates', Arabia: 'United Arab Emirates' }[bracket] || bracket;
+}
+
+// True for the first ride ever in its country (across every year), so a
+// "new countries" goal counts each country once, the first time you ride there.
+const firstCountryRides = new WeakMap();   // all rides -> Set of first rides
+function isFirstRideInCountry(r, all) {
+  if (!firstCountryRides.has(all)) {
+    const seen = new Set(), firsts = new Set();
+    all.slice().sort((a, b) => `${a.date} ${a.time || ''}`.localeCompare(`${b.date} ${b.time || ''}`))
+      .forEach(x => { const c = goalCountry(x); if (c && !seen.has(c)) { seen.add(c); firsts.add(x); } });
+    firstCountryRides.set(all, firsts);
+  }
+  return firstCountryRides.get(all).has(r);
+}
+
 const GOALS_2026 = [
   { key: 'km',      label: 'Distance',       target: 1000, unit: 'km', color: 'var(--jersey)', get: r => r.distance_km || 0 },
   { key: 'hours',   label: 'Time',           target: 50,   unit: 'h',  color: 'var(--speed)',  get: r => parseDuration(r.moving_time) / 3600 },
@@ -27,6 +51,9 @@ const GOALS_2026 = [
   { key: 'w150',    label: '150 W+ avg rides', target: 5,  unit: 'rides', color: 'var(--power)',
     count: r => (r.power_avg_w || 0) >= 150 && (r.distance_km || 0) > 10, note: 'Rides over 10 km', noPace: true },
   { key: 'w180',    label: 'Best avg power', target: 180,  unit: 'W',  color: 'var(--power)',  get: r => r.power_avg_w || 0, single: true, note: 'On any ride' },
+  { key: 'ftp',     label: 'FTP',            target: 165,  unit: 'W',  color: 'var(--power)',  get: r => r.ftp || 0, single: true, note: 'Your FTP, from ftp_history.json' },
+  { key: 'climb500', label: 'Biggest climb', target: 500,  unit: 'm',  color: 'var(--kom)',    get: r => r.elevation_m || 0, single: true, note: '500 m of climbing in a single ride' },
+  { key: 'countries', label: 'New countries', target: 10,  unit: 'countries', color: 'var(--sprint)', count: isFirstRideInCountry, noPace: true, note: 'Countries ridden in for the first time ever' },
 ];
 
 // 2027 goals.
@@ -40,6 +67,9 @@ const GOALS_2027 = [
   { key: 'w150',    label: '150 W+ avg rides', target: 20,  unit: 'rides', color: 'var(--power)',
     count: r => (r.power_avg_w || 0) >= 150 && (r.distance_km || 0) > 10, note: 'Rides over 10 km', noPace: true },
   { key: 'w180',    label: 'Best avg power', target: 200,  unit: 'W',  color: 'var(--power)',  get: r => r.power_avg_w || 0, single: true, note: 'On any ride' },
+  { key: 'ftp',     label: 'FTP',            target: 180,  unit: 'W',  color: 'var(--power)',  get: r => r.ftp || 0, single: true, note: 'Your FTP, from ftp_history.json' },
+  { key: 'climb1000', label: 'Biggest climb', target: 1000, unit: 'm', color: 'var(--kom)',    get: r => r.elevation_m || 0, single: true, note: '1,000 m of climbing in a single ride' },
+  { key: 'countries', label: 'New countries', target: 10,  unit: 'countries', color: 'var(--sprint)', count: isFirstRideInCountry, noPace: true, note: 'Countries ridden in for the first time ever' },
 ];
 
 const RIDE_YEAR_GOALS = {

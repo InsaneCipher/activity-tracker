@@ -14,8 +14,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/site.css?v=2026-11-24-1">
-    <link rel="stylesheet" href="css/rides.css?v=2026-11-24-1">
+    <link rel="stylesheet" href="css/site.css?v=2026-12-18-7">
+    <link rel="stylesheet" href="css/rides.css?v=2026-12-18-7">
 </head>
 <body>
 <header class="hero">
@@ -239,6 +239,10 @@
     <div id="routes-view" class="view">
         <div class="section-title">Where you've ridden</div>
         <div class="map-card">
+            <div class="map-zoom-bar">
+                <span class="map-zoom-name"></span>
+                <button type="button" class="map-back" id="map-back">Show whole world</button>
+            </div>
             <div class="world-map-box" id="world-map"></div>
             <div class="map-tip" id="map-tip" hidden></div>
             <div class="map-legend">
@@ -298,15 +302,16 @@
 
     <footer class="page-foot">Synced from Strava every 15 minutes.</footer>
 </main>
-<script src="js/rides.js?v=2026-11-24-1"></script>
-<script src="js/goals-rides.js?v=2026-11-24-1"></script>
-<script src="js/goals.js?v=2026-11-24-1"></script>
-<script src="js/hero.js?v=2026-11-24-1"></script>
-<script src="js/name-scroll.js?v=2026-11-24-1"></script>
-<script src="js/column-picker.js?v=2026-11-24-1"></script>
-<script src="js/filter-toggle.js?v=2026-11-24-1"></script>
-<script src="js/kit-stats.js?v=2026-11-24-1"></script>
-<script src="js/rides-ui.js?v=2026-11-24-1"></script>
-<script src="js/version.js?v=2026-11-24-1"></script>
+<script src="js/rides.js?v=2026-12-18-7"></script>
+<script src="js/goals-rides.js?v=2026-12-18-7"></script>
+<script src="js/goals.js?v=2026-12-18-7"></script>
+<script src="js/hero.js?v=2026-12-18-7"></script>
+<script src="js/name-scroll.js?v=2026-12-18-7"></script>
+<script src="js/column-picker.js?v=2026-12-18-7"></script>
+<script src="js/filter-toggle.js?v=2026-12-18-7"></script>
+<script src="js/kit-stats.js?v=2026-12-18-7"></script>
+<script src="js/map-zoom.js?v=2026-12-18-7"></script>
+<script src="js/rides-ui.js?v=2026-12-18-7"></script>
+<script src="js/version.js?v=2026-12-18-7"></script>
 </body>
 </html>

@@ -825,11 +825,13 @@ document.querySelectorAll('#group-picker .group-btn[data-group]').forEach(btn =>
 const CONTINENTS = {
   Europe: ['Switzerland', 'France', 'Belgium', 'Hungary', 'Ireland', 'Italy', 'Spain', 'Netherlands',
            'Germany', 'Austria', 'United Kingdom', 'UK', 'England', 'Scotland', 'Wales', 'Norway',
-           'Portugal', 'Denmark', 'Sweden', 'Czechia', 'Poland', 'Croatia', 'Slovenia', 'Monaco', 'Andorra'],
+           'Portugal', 'Denmark', 'Sweden', 'Czechia', 'Poland', 'Croatia', 'Slovenia', 'Monaco', 'Andorra',
+           'Slovakia', 'Ukraine', 'Greece', 'Finland', 'Iceland', 'Luxembourg', 'Liechtenstein', 'Romania',
+           'Bulgaria', 'Serbia', 'Estonia', 'Latvia', 'Lithuania'],
   Asia: ['Arabia', 'Hudayriyat', 'United Arab Emirates', 'Bahrain', 'Bhutan', 'Japan', 'China', 'India', 'Nepal', 'UAE', 'Oman',
          'Qatar', 'Saudi Arabia', 'Jordan', 'Thailand', 'Vietnam', 'South Korea', 'Korea', 'Indonesia'],
   'North America': ['USA', 'United States', 'Canada', 'Mexico'],
-  'South America': ['Brazil', 'Colombia', 'Argentina', 'Chile', 'Peru'],
+  'South America': ['Brazil', 'Colombia', 'Argentina', 'Chile', 'Peru', 'Bolivia', 'Ecuador', 'Uruguay', 'Venezuela', 'Paraguay'],
   Africa: ['Morocco', 'South Africa', 'Kenya', 'Egypt', 'Rwanda'],
   Oceania: ['Australia', 'New Zealand'],
 };
