@@ -165,6 +165,7 @@ function renderGoals(rides) {
       </div>`;
   }).join('');
 
+  renderGoalCalendar(weeks);
   renderYearGoals(rides);
 
   if (!goalsAnimated) {
@@ -173,6 +174,72 @@ function renderGoals(rides) {
   } else {
     box.classList.remove('animate');
   }
+}
+
+// ---- Week-by-week calendar ----
+// The last 12 months of weeks (from your first activity, if that's later), grouped by month (a week belongs to
+// the month its Monday is in). Each week has one dot per weekly goal: filled
+// in the goal's colour when it was hit, hollow when it was missed. This week
+// is still going, so its unhit goals are dashed rather than missed.
+function renderGoalCalendar(weeks) {
+  const body = document.getElementById('goal-cal-body');
+  if (!body) return;
+  const goals = cfg.weeklyTargets, metrics = cfg.weeklyMetrics;
+  const yearAgo = new Date(weeks[weeks.length - 1].start); yearAgo.setFullYear(yearAgo.getFullYear() - 1);
+  const recent = weeks.filter(w => w.start > yearAgo);
+  const first = recent.findIndex(w => metrics.some(m => w.totals[m.key] > 0));
+  const shown = first < 0 ? [] : recent.slice(first);
+  const last = weeks.length - 1;
+  const hitOf = w => metrics.filter(m => w.totals[m.key] >= goals[m.key]);
+  const fmtDay = d => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+  const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  // "7–13", or "31 Aug–6 Sep" for a week that crosses into the next month.
+  const range = (a, b) => a.getMonth() === b.getMonth() ? `${a.getDate()}–${b.getDate()}`
+    : `${a.getDate()} ${MON[a.getMonth()]}–${b.getDate()} ${MON[b.getMonth()]}`;
+
+  // Summary next to the title: finished weeks with every goal hit.
+  const done = shown.filter(w => w !== weeks[last]);
+  const allHit = done.filter(w => hitOf(w).length === metrics.length).length;
+  document.getElementById('goal-cal-sum').textContent = done.length
+    ? `Every goal hit in ${allHit} of ${done.length} finished week${done.length === 1 ? '' : 's'}${shown[0].start <= yearAgo || recent.length < weeks.length ? ' in the last 12 months' : ''}` : '';
+
+  if (!shown.length) { body.innerHTML = '<div class="gc-empty">Your weeks show here once you start.</div>'; return; }
+
+  // Key: which dot is which goal.
+  const key = `<div class="gc-key">${metrics.map(m =>
+    `<span><i style="background:${m.color}"></i>${m.label}</span>`).join('')}
+    <span><i class="gc-missed"></i>Missed</span></div>`;
+
+  // Group the weeks into months.
+  const months = [];
+  shown.forEach(w => {
+    const id = `${w.start.getFullYear()}-${w.start.getMonth()}`;
+    if (!months.length || months[months.length - 1].id !== id) months.push({ id, start: w.start, weeks: [] });
+    months[months.length - 1].weeks.push(w);
+  });
+
+  body.innerHTML = key + '<div class="gc-months">' + months.map(mo => {
+    const finished = mo.weeks.filter(w => w !== weeks[last]);
+    const full = finished.filter(w => hitOf(w).length === metrics.length).length;
+    const rows = mo.weeks.map(w => {
+      const now = w === weeks[last];
+      const end = new Date(w.start); end.setDate(end.getDate() + 6);
+      const hit = hitOf(w), all = hit.length === metrics.length;
+      const dots = metrics.map(m => {
+        const ok = w.totals[m.key] >= goals[m.key];
+        const tip = `${m.label}: ${withUnit(m, w.totals[m.key])} of ${withUnit(m, goals[m.key])}`;
+        return `<i class="gc-dot${ok ? ' hit' : now ? ' pending' : ''}"${ok ? ` style="background:${m.color}"` : ''} title="${tip}"></i>`;
+      }).join('');
+      return `<div class="gc-week${now ? ' now' : ''}${all ? ' all' : ''}" title="Week of ${fmtDay(w.start)}: ${hit.length} of ${metrics.length} goals hit${now ? ' so far' : ''}">
+        <span class="gc-dates">${now ? 'This week' : range(w.start, end)}</span>
+        <span class="gc-dots">${dots}</span>
+        <span class="gc-all">${all ? '✓' : ''}</span></div>`;
+    }).join('');
+    return `<div class="gc-month">
+      <div class="gc-month-head"><b>${mo.start.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' })}</b>
+        ${finished.length ? `<span title="Weeks with every goal hit">${full}/${finished.length}</span>` : ''}</div>
+      ${rows}</div>`;
+  }).join('') + '</div>';
 }
 
 // ---- Year goals ----

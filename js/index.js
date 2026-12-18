@@ -234,6 +234,7 @@ Promise.allSettled([loadFolder('ride_data', 'rides'), loadFolder('walk_data', 'w
       },
     }, getComputedStyle(document.documentElement).getPropertyValue('--walk').trim());
     allActivities = all;
+    if (window.renderWeekChart) renderWeekChart(all);   // js/home-week.js
     renderCalendar(all);
     renderRecent(all);
 

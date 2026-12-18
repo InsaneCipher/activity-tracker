@@ -70,6 +70,50 @@
 .legend span{display:flex;align-items:center;gap:6px;}
 .dot{width:12px;height:12px;border-radius:3px;display:inline-block;}
 
+/* ---------------- One week's activity (js/home-week.js) ---------------- */
+.wk-head{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:10px 16px;margin:36px 0 14px;}
+.wk-head .section-title{margin:0;}
+.wk-sum{font-size:0.84rem;color:var(--ink-2);margin-top:3px;}
+.wk-sum b{color:var(--ink);font-weight:800;}
+.wk-nav{display:flex;align-items:center;gap:8px;}
+.wk-range{font-size:0.86rem;font-weight:600;color:var(--ink-2);min-width:118px;text-align:center;}
+.wk-btn{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);
+  font:700 1.35rem/1 var(--font);cursor:pointer;display:grid;place-items:center;padding:0 0 3px;}
+.wk-btn:hover:not(:disabled){background:var(--panel-hover);border-color:var(--line-strong);}
+.wk-btn:disabled{opacity:0.35;cursor:default;}
+.week-wrap{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px 16px;}
+.week-chart{display:grid;grid-template-columns:44px 1fr;height:250px;}
+.wk-axis{position:relative;margin-bottom:38px;}   /* same as .wk-plot, so labels line up with gridlines */
+.wk-axis span{position:absolute;right:10px;transform:translateY(50%);font-size:0.72rem;color:var(--muted);white-space:nowrap;}
+.wk-plot{position:relative;display:grid;grid-template-columns:repeat(7, 1fr);border-bottom:1px solid var(--line-strong);margin-bottom:38px;}
+.wk-grid{position:absolute;left:0;right:0;border-top:1px dashed var(--line);pointer-events:none;}
+.wk-day{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;cursor:default;}
+.wk-day:hover{background:rgba(21,35,63,0.035);border-radius:8px 8px 0 0;}
+.wk-bar{width:min(46%, 46px);display:flex;flex-direction:column-reverse;gap:2px;position:relative;}
+.wk-bar i{display:block;width:100%;border-radius:2px;}
+.wk-bar i:last-child{border-radius:5px 5px 2px 2px;}
+.wk-bar i.ride{background:var(--ride);}
+.wk-bar i.walk{background:var(--walk);}
+.wk-val{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);margin-bottom:5px;font-size:0.74rem;font-weight:700;color:var(--ink);white-space:nowrap;}
+.wk-lab{position:absolute;top:100%;left:0;right:0;text-align:center;margin-top:8px;font-size:0.78rem;color:var(--ink-2);line-height:1.25;}
+.wk-lab small{display:block;font-size:0.7rem;color:var(--muted);}
+.wk-day.today .wk-lab{color:var(--ink);font-weight:800;}
+.wk-day.future .wk-lab{opacity:0.5;}
+.wk-empty{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-size:0.88rem;pointer-events:none;}
+.wk-tip{position:absolute;z-index:5;pointer-events:none;background:var(--ink);color:#fff;border-radius:8px;padding:8px 11px;
+  font-size:0.78rem;line-height:1.45;max-width:260px;box-shadow:0 6px 18px rgba(21,35,63,0.25);}
+.wk-tip b{display:block;margin-bottom:2px;}
+.wk-tip i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;}
+@media (max-width: 560px){
+  .week-wrap{padding:16px 12px 12px;}
+  .week-chart{grid-template-columns:36px 1fr;height:220px;}
+  .wk-axis span{right:6px;font-size:0.66rem;}
+  .wk-bar{width:62%;}
+  .wk-val{font-size:0.66rem;}
+  .wk-lab{font-size:0.72rem;}
+  .wk-range{min-width:0;}
+}
+
 /* ---------------- Recent activities ---------------- */
 .table-wrap table{min-width:860px;}
 td.name{max-width:300px;}

@@ -4,8 +4,12 @@
     {
       "version": "2.3.0",
       "date": "2026-12-18",
-      "title": "New goals and a zooming world map",
+      "title": "New goals, a week-by-week calendar and a zooming world map",
       "changes": [
+        {
+          "type": "new",
+          "text": "Homepage: a weekly activity chart showing hours of riding and walking for each day, Monday to Sunday. Use the arrows to step back through earlier weeks."
+        },
         {
           "type": "new",
           "text": "Year goal for riding in 10 countries you've never ridden in before, for 2026 and 2027."
@@ -17,6 +21,10 @@
         {
           "type": "new",
           "text": "Year goals for FTP: 165 W in 2026 and 180 W in 2027."
+        },
+        {
+          "type": "new",
+          "text": "Goals tab: a Week by week calendar under the weekly goals (Rides and Walks) shows which goals you hit each week, month by month. It starts collapsed; click it to open."
         },
         {
           "type": "new",
