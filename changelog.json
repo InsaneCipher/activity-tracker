@@ -23,7 +23,7 @@
           "text": "Routes tab: click a continent in the By continent view, or a country in the By country view (or one of your countries on the map), to zoom the world map into that continent. Countries from other continents are greyed out; Show whole world zooms back out."
         },
         {
-          "type": "fix",
+          "type": "fixed",
           "text": "Bolivia, Slovakia and Ukraine now sit under their continents instead of Other."
         }
       ]
