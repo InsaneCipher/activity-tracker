@@ -457,6 +457,44 @@
       "bike": "Renpho Smart S",
       "app": "Rouvy",
       "device": "Rouvy"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "19:08",
+      "map_name": "Prague - Hvězda (Czechia)",
+      "distance_km": 4.49,
+      "moving_time": "8:07",
+      "elevation_m": 0,
+      "relative_effort": 27,
+      "weighted_avg_power_w": 196,
+      "total_work_kj": 98,
+      "training_load": 19,
+      "intensity_pct": 119,
+      "speed_avg_kmh": 33.2,
+      "speed_max_kmh": 37.5,
+      "heart_rate_avg_bpm": 180,
+      "heart_rate_max_bpm": 189,
+      "cadence_avg": 81,
+      "cadence_max": 86,
+      "power_avg_w": 202,
+      "power_max_w": 232,
+      "calories": 94,
+      "ftp": 165,
+      "url": "https://www.strava.com/activities/21435474577",
+      "elapsed_time": "8:07",
+      "zones": {
+        "recovery_sec": 0,
+        "endurance_sec": 0,
+        "tempo_sec": 0,
+        "threshold_sec": 0,
+        "vo2max_sec": 156,
+        "anaerobic_sec": 332,
+        "neuromuscular_sec": 0
+      },
+      "bike_id": "b18660663",
+      "bike": "Renpho Smart S",
+      "app": "Rouvy",
+      "device": "Rouvy"
     }
   ]
 }
