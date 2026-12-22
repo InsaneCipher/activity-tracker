@@ -381,6 +381,44 @@
       "bike": "Renpho Smart S",
       "app": "Rouvy",
       "device": "Rouvy"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "18:02",
+      "map_name": "Tokyo - The Largest in the World (Japan)",
+      "distance_km": 10.11,
+      "moving_time": "21:05",
+      "elevation_m": 27,
+      "relative_effort": 40,
+      "weighted_avg_power_w": 141,
+      "total_work_kj": 184,
+      "training_load": 25,
+      "intensity_pct": 85,
+      "speed_avg_kmh": 28.8,
+      "speed_max_kmh": 36.1,
+      "heart_rate_avg_bpm": 164,
+      "heart_rate_max_bpm": 184,
+      "cadence_avg": 70,
+      "cadence_max": 94,
+      "power_avg_w": 145,
+      "power_max_w": 248,
+      "calories": 175,
+      "ftp": 165,
+      "url": "https://www.strava.com/activities/21434905491",
+      "elapsed_time": "22:25",
+      "zones": {
+        "recovery_sec": 2,
+        "endurance_sec": 27,
+        "tempo_sec": 872,
+        "threshold_sec": 300,
+        "vo2max_sec": 20,
+        "anaerobic_sec": 46,
+        "neuromuscular_sec": 1
+      },
+      "bike_id": "b18660663",
+      "bike": "Renpho Smart S",
+      "app": "Rouvy",
+      "device": "Rouvy"
     }
   ]
 }
