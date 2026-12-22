@@ -419,6 +419,44 @@
       "bike": "Renpho Smart S",
       "app": "Rouvy",
       "device": "Rouvy"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "18:31",
+      "map_name": "Budapest - Capital of Hungary (Hungary)",
+      "distance_km": 13.0,
+      "moving_time": "25:41",
+      "elevation_m": 39,
+      "relative_effort": 72,
+      "weighted_avg_power_w": 166,
+      "total_work_kj": 265,
+      "training_load": 43,
+      "intensity_pct": 101,
+      "speed_avg_kmh": 30.4,
+      "speed_max_kmh": 39.2,
+      "heart_rate_avg_bpm": 175,
+      "heart_rate_max_bpm": 188,
+      "cadence_avg": 74,
+      "cadence_max": 95,
+      "power_avg_w": 172,
+      "power_max_w": 267,
+      "calories": 253,
+      "ftp": 165,
+      "url": "https://www.strava.com/activities/21435285784",
+      "elapsed_time": "28:31",
+      "zones": {
+        "recovery_sec": 0,
+        "endurance_sec": 0,
+        "tempo_sec": 61,
+        "threshold_sec": 898,
+        "vo2max_sec": 402,
+        "anaerobic_sec": 178,
+        "neuromuscular_sec": 4
+      },
+      "bike_id": "b18660663",
+      "bike": "Renpho Smart S",
+      "app": "Rouvy",
+      "device": "Rouvy"
     }
   ]
 }
