@@ -495,6 +495,44 @@
       "bike": "Renpho Smart S",
       "app": "Rouvy",
       "device": "Rouvy"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "13:58",
+      "map_name": "ROUVY - Saskatchewan River Crossing | Canada",
+      "distance_km": 16.55,
+      "moving_time": "30:13",
+      "elevation_m": 72,
+      "relative_effort": 69,
+      "weighted_avg_power_w": 150,
+      "total_work_kj": 269,
+      "training_load": 41,
+      "intensity_pct": 91,
+      "speed_avg_kmh": 32.9,
+      "speed_max_kmh": 64.9,
+      "heart_rate_avg_bpm": 169,
+      "heart_rate_max_bpm": 189,
+      "cadence_avg": 72,
+      "cadence_max": 94,
+      "power_avg_w": 148,
+      "power_max_w": 233,
+      "calories": 257,
+      "ftp": 165,
+      "url": "https://www.strava.com/activities/21464309098",
+      "elapsed_time": "31:27",
+      "zones": {
+        "recovery_sec": 12,
+        "endurance_sec": 127,
+        "tempo_sec": 1074,
+        "threshold_sec": 308,
+        "vo2max_sec": 177,
+        "anaerobic_sec": 118,
+        "neuromuscular_sec": 0
+      },
+      "bike_id": "b18660663",
+      "bike": "Renpho Smart S",
+      "app": "Rouvy",
+      "device": "Rouvy"
     }
   ]
 }
