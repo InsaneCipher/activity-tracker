@@ -460,7 +460,7 @@ function renderGoalBadge(rides) {
 
   const item = (hit, total, label, sub, kind) => `
     <button type="button" class="hg-item ${kind}${hit === total ? ' all' : ''}" data-open-goals>
-      <span class="hg-ring">${ringSegments(hit, total)}<span class="hg-count"><b>${hit}</b>/${total}</span></span>
+      <span class="hg-ring">${ringSegments(hit, total)}<span class="hg-count${String(hit).length + String(total).length > 2 ? ' wide' : ''}"><b>${hit}</b>/${total}</span></span>
       <span class="hg-text"><span class="hg-label">${label}</span><span class="hg-sub">${sub}</span></span>
     </button>`;
   box.innerHTML =

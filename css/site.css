@@ -162,6 +162,9 @@ a{color:inherit;}
 @keyframes hg-light{from{stroke:rgba(255,255,255,0.18);filter:none;}}
 .hg-count{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:0.82rem;font-weight:700;color:rgba(255,255,255,0.6);}
 .hg-count b{font-size:1.45rem;font-weight:800;font-style:italic;font-stretch:115%;color:#fff;margin-right:1px;}
+/* Double-digit counts ("11/11") get smaller so they stay inside the ring */
+.hg-count.wide{font-size:0.66rem;letter-spacing:-0.02em;}
+.hg-count.wide b{font-size:1.05rem;font-stretch:100%;}
 .hg-text{display:flex;flex-direction:column;gap:2px;}
 .hg-label{font-weight:800;font-size:0.98rem;letter-spacing:-0.01em;}
 .hg-sub{font-size:0.78rem;color:rgba(255,255,255,0.62);}
@@ -179,6 +182,8 @@ a{color:inherit;}
   .hg-item{flex:1 1 0;gap:10px;padding:8px 12px 8px 8px;border-radius:16px;}
   .hg-ring{width:54px;height:54px;}
   .hg-count b{font-size:1.15rem;}
+  .hg-count.wide{font-size:0.58rem;}
+  .hg-count.wide b{font-size:0.86rem;}
   .hg-label{font-size:0.86rem;}
   .hg-sub{font-size:0.72rem;}
 }

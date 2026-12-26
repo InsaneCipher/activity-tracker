@@ -2,6 +2,21 @@
   "_about": "The site's changelog: one entry per day with changes, newest first. The first entry's version is the one shown in every page's footer. Version numbers: major for a redesign or rebuild, minor for days that add something new, patch for fix-only days. Each change is \"new\", \"improved\" or \"fixed\".",
   "entries": [
     {
+      "version": "2.4.0",
+      "date": "2026-12-26",
+      "title": "Day streaks",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Homepage: your current streak of active days and your best ever streak, next to the Last 12 months calendar."
+        },
+        {
+          "type": "fix",
+          "text": "The goal rings at the top of each page shrink their numbers for double-digit counts like 11/11, so they fit inside the ring."
+        }
+      ]
+    },
+    {
       "version": "2.3.0",
       "date": "2026-12-18",
       "title": "New goals, a week-by-week calendar and a zooming world map",

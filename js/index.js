@@ -165,6 +165,42 @@ function renderCalendar(all) {
   document.getElementById('calendar').innerHTML = `<div class="cal-labels">${labels}</div>${weeks}`;
 }
 
+/* ---------- Day streaks, next to the calendar's title ---------- */
+// Days in a row with at least one ride or walk. Today doesn't break the
+// current streak until it's over: with nothing yet today, it counts back from
+// yesterday.
+function renderStreaks(all) {
+  const box = document.getElementById('cal-streaks');
+  if (!box) return;
+  const days = new Set(all.map(a => a.date).filter(Boolean));
+  const dayAfter = iso => { const d = new Date(iso + 'T00:00'); d.setDate(d.getDate() + 1); return localDate(d); };
+
+  // Best: the longest run of days ever (and when it ended).
+  let best = 0, bestEnd = null;
+  [...days].sort().forEach(iso => {
+    let len = 0, d = iso;
+    const prev = new Date(iso + 'T00:00'); prev.setDate(prev.getDate() - 1);
+    if (days.has(localDate(prev))) return;   // not the start of a run
+    while (days.has(d)) { len++; bestEnd = len > best ? d : bestEnd; d = dayAfter(d); }
+    if (len > best) best = len;
+  });
+
+  // Current: counting back from today (or yesterday).
+  const day = new Date(); day.setHours(0, 0, 0, 0);
+  const activeToday = days.has(localDate(day));
+  if (!activeToday) day.setDate(day.getDate() - 1);
+  let current = 0;
+  while (days.has(localDate(day))) { current++; day.setDate(day.getDate() - 1); }
+
+  const n = v => `${v} day${v === 1 ? '' : 's'}`;
+  const bestTip = best ? `Longest run of active days, ending ${prettyDate(bestEnd)}` : '';
+  box.innerHTML = `
+    <span class="streak-pill${current ? ' on' : ''}" title="${current && !activeToday ? 'Nothing yet today: do something to keep it going' : 'Days in a row with a ride or walk'}">
+      Current streak <b>${n(current)}</b></span>
+    <span class="streak-pill best${current && current >= best ? ' record' : ''}" title="${bestTip}">
+      Best <b>${n(best)}</b></span>`;
+}
+
 /* ---------- Recent activities ---------- */
 function renderRecent(all) {
   const recent = all.slice().sort(byNewest).slice(0, RECENT_COUNT);
@@ -236,6 +272,7 @@ Promise.allSettled([loadFolder('ride_data', 'rides'), loadFolder('walk_data', 'w
     allActivities = all;
     if (window.renderWeekChart) renderWeekChart(all);   // js/home-week.js
     renderCalendar(all);
+    renderStreaks(all);
     renderRecent(all);
 
     const newest = all.slice().sort(byNewest)[0];
