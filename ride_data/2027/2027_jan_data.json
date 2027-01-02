@@ -77,6 +77,36 @@
       "bike": "Cube Attain SLX",
       "app": "Rouvy",
       "device": "Rouvy"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "11:37",
+      "map_name": "Lunch Ride",
+      "distance_km": 0.57,
+      "moving_time": "4:08",
+      "elevation_m": 0,
+      "relative_effort": 1,
+      "weighted_avg_power_w": null,
+      "total_work_kj": 9,
+      "training_load": null,
+      "intensity_pct": null,
+      "speed_avg_kmh": 8.3,
+      "speed_max_kmh": 15.5,
+      "heart_rate_avg_bpm": 133,
+      "heart_rate_max_bpm": 146,
+      "cadence_avg": null,
+      "cadence_max": null,
+      "power_avg_w": 34,
+      "power_max_w": null,
+      "calories": 45,
+      "ftp": 165,
+      "url": "https://www.strava.com/activities/21554501483",
+      "elapsed_time": "4:08",
+      "zones": null,
+      "bike_id": null,
+      "bike": null,
+      "app": "Outdoor",
+      "device": "Garmin Venu 4"
     }
   ]
 }
